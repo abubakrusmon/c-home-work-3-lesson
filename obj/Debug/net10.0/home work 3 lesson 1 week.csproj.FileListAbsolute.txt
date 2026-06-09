@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.AssemblyInfo.cs
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\bin\Debug\net10.0\home work 3 lesson 1 week.exe
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\bin\Debug\net10.0\home work 3 lesson 1 week.deps.json
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\bin\Debug\net10.0\home work 3 lesson 1 week.runtimeconfig.json
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\bin\Debug\net10.0\home work 3 lesson 1 week.dll
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\bin\Debug\net10.0\home work 3 lesson 1 week.pdb
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.dll
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\refint\home work 3 lesson 1 week.dll
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.pdb
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\home work 3 lesson 1 week.genruntimeconfig.cache
+C:\Users\Asus\Desktop\home work 3 lesson 1 week\obj\Debug\net10.0\ref\home work 3 lesson 1 week.dll
